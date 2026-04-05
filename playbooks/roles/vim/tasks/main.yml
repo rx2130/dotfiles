@@ -10,7 +10,6 @@
   - kyazdani42/nvim-tree.lua
   - tpope/vim-dispatch
   - AndrewRadev/linediff.vim
-  - sainnhe/gruvbox-material
   - ibhagwan/fzf-lua
   - tpope/vim-fugitive
   - tpope/vim-rhubarb
