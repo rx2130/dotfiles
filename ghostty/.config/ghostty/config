@@ -33,7 +33,6 @@ keybind = cmd+shift+[=text:\x00p
 keybind = cmd+shift+enter=text:\x00z
 keybind = cmd+d=text:\x00v
 keybind = cmd+shift+d=text:\x00s
-keybind = ctrl+space=text:\x00
 keybind = ctrl+tab=text:\x00\t
 
 keybind = cmd+digit_1=text:\x001
@@ -45,10 +44,6 @@ keybind = cmd+digit_6=text:\x006
 keybind = cmd+digit_7=text:\x007
 keybind = cmd+digit_8=text:\x008
 keybind = cmd+digit_9=text:\x009
-
-# vim tab fold
-keybind = ctrl+six=text:\x1e
-keybind = ctrl+i=text:\x0ei
 
 # cmd+a copy-on-select disable
 keybind = cmd+a=unbind
